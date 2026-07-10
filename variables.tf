@@ -12,5 +12,5 @@ variable "location" {
 variable "vm_size" {
   description = "Virtual machine size for the AKS system node pool"
   type        = string
-  default     = "Standard_B2s"
+  default     = "Standard_B4as_v2"
 }
