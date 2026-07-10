@@ -73,6 +73,8 @@ Terraform successfully created:
 - Node Pool
 - Managed Identity
 
+<img width="1001" height="402" alt="Screenshot 2026-07-09 231441" src="https://github.com/user-attachments/assets/e861f7ee-2b09-4c3b-af0e-0c9448298a86" />
+
 ---
 
 ## Generate kubeconfig
@@ -90,6 +92,7 @@ export KUBECONFIG=$PWD/kubeconfig
 kubectl cluster-info
 kubectl get nodes
 ```
+<img width="767" height="90" alt="Screenshot 2026-07-09 232808" src="https://github.com/user-attachments/assets/9afd17f2-f432-4911-b104-51ea99313818" />
 
 The cluster was successfully connected and the Kubernetes node reached the **Ready** state.
 
@@ -108,6 +111,11 @@ kubectl get pods
 kubectl get services
 kubectl get deployments
 ```
+<img width="692" height="132" alt="Screenshot 2026-07-09 232936" src="https://github.com/user-attachments/assets/f9a9df90-6b2c-424e-b2f8-c66a8d2f982d" />
+
+<img width="872" height="175" alt="Screenshot 2026-07-09 233040" src="https://github.com/user-attachments/assets/e04f901d-e590-47a8-a7b5-d7ecb36018ab" />
+
+<img width="1432" height="597" alt="Screenshot 2026-07-09 233305" src="https://github.com/user-attachments/assets/eaccb2f1-e952-48e3-bb25-637a641a92e8" />
 
 After deployment, all pods entered the **Running** state.
 
@@ -129,18 +137,7 @@ http://<EXTERNAL-IP>
 
 The sample Store Front application loaded successfully through the Azure Load Balancer.
 
----
-
-# Verification
-
-The following items were successfully verified:
-
-- Terraform deployment completed successfully
-- AKS cluster created
-- Kubernetes node available
-- All application pods running
-- Kubernetes services created
-- Store Front accessible from a public IP
+<img width="1912" height="1067" alt="Screenshot 2026-07-09 232605" src="https://github.com/user-attachments/assets/ef38fcef-4764-4e4d-8c55-d96682bec701" />
 
 ---
 
